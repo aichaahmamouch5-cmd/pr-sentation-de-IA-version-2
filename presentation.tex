@@ -1,0 +1,157 @@
+% ============================================================
+%  PRÉSENTATION DE SOUTENANCE (Beamer)
+%  Compiler : Outils -> Compiler et visualiser (2 fois)
+%  Chaque personne modifie SEULEMENT son fichier dans diapos/
+%  Les images doivent être dans le dossier images/
+% ============================================================
+\documentclass[11pt,aspectratio=169,xcolor=table]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[french]{babel}
+\usepackage{tikz}
+\usetikzlibrary{positioning,shadows}
+
+\graphicspath{{images/}}
+
+% ---------- Thème et couleurs de l'ENTA ----------
+\usetheme{Madrid}
+\definecolor{bleuenta}{RGB}{31,78,121}
+\definecolor{bleuclair}{RGB}{91,155,213}
+\setbeamercolor{structure}{fg=bleuenta}
+\setbeamercolor{palette primary}{bg=bleuenta,fg=white}
+\setbeamercolor{palette secondary}{bg=bleuenta!85,fg=white}
+\setbeamercolor{palette tertiary}{bg=bleuenta!70,fg=white}
+\setbeamercolor{frametitle}{bg=bleuenta,fg=white}
+\setbeamercolor{title}{bg=bleuenta,fg=white}
+\setbeamercolor{block title}{bg=bleuenta,fg=white}
+\setbeamercolor{block body}{bg=bleuclair!12}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+
+% Petite étiquette "Présentée par" en haut à droite des diapositives
+\newcommand{\orateur}[1]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north east, fill=bleuclair!25, text=bleuenta, font=\scriptsize\bfseries,
+          rounded corners=3pt, inner sep=3pt] at ([xshift=-4pt,yshift=-30pt]current page.north east) {#1};
+  \end{tikzpicture}}
+
+\title[Biais et hallucinations de l'IA]{Biais et hallucinations\\de l'intelligence artificielle}
+\subtitle{Rapport de soutenance}
+\author[Ouahiddyne, Boumhaout, Ahmamouch, Bouzzine]{Malak Ouahiddyne \and Fatima Ezzahra Boumhaout \\ Aicha Ahmamouch \and Btissam Bouzzine}
+\institute[ENTA Dakhla]{Encadré par : Pr A. JIBOUNI \\ École Nationale des Technologies Avancées -- Dakhla}
+\date{10/12/2026}
+
+\begin{document}
+
+% ============================================================
+% 1. Page de titre
+% ============================================================
+\begin{frame}[plain]
+  \centering
+  \includegraphics[width=0.55\textwidth]{logo-ecole.png}\\[0.15cm]
+  {\color{bleuenta}\rule{0.9\textwidth}{1pt}}\\[0.2cm]
+  {\Large\bfseries\color{bleuenta} Biais et hallucinations de l'intelligence artificielle\par}
+  \vspace{0.15cm}
+  {\normalsize\itshape Rapport de soutenance\par}
+  {\color{bleuenta}\rule{0.9\textwidth}{1pt}}\\[0.25cm]
+  \includegraphics[height=1.7cm]{illustration-ia.png}\\[0.15cm]
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \small\textbf{Présenté par :}\\
+      Malak Ouahiddyne\\
+      Fatima Ezzahra Boumhaout\\
+      Aicha Ahmamouch\\
+      Btissam Bouzzine
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \small\textbf{Encadré par :} Pr A. JIBOUNI\\[4pt]
+      \textbf{Date :} 10/12/2026
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================
+% 2. Plan
+% ============================================================
+\begin{frame}{Plan de la présentation}
+  \begin{enumerate}
+    \item Introduction générale
+    \item Axe 1 -- Les fondements de l'IA
+    \item Axe 2 -- Les biais et les hallucinations
+    \item Axe 3 -- Exemples et conséquences
+    \item Axe 4 -- Solutions et perspectives
+    \item Notre travail collaboratif avec Git et GitHub
+    \item Conclusion générale
+  \end{enumerate}
+\end{frame}
+
+% ============================================================
+% Les parties : un fichier par personne (dossier diapos/)
+% ============================================================
+\input{diapos/0-introduction}
+\input{diapos/1-axe1-fondements}
+\input{diapos/2-axe2-biais-hallucinations}
+\input{diapos/3-axe3-exemples-consequences}
+\input{diapos/4-axe4-solutions-perspectives}
+
+% ============================================================
+% 14. Travail collaboratif Git / GitHub
+% ============================================================
+\section{Travail collaboratif}
+
+\begin{frame}{Notre travail collaboratif avec Git et GitHub}
+  \begin{columns}[c]
+    \begin{column}{0.52\textwidth}
+      \centering
+      \begin{tikzpicture}[x=0.85cm, y=0.62cm,
+          c/.style={circle, fill=bleuenta, inner sep=1.8pt},
+          b/.style={circle, fill=bleuclair, inner sep=1.8pt},
+          lbl/.style={font=\tiny, anchor=west}]
+        \draw[bleuenta, line width=1.2pt] (0,0) -- (7,0);
+        \node[font=\tiny\bfseries, anchor=east, text=bleuenta] at (0,0) {main};
+        \foreach \x in {0,7} \node[c] at (\x,0) {};
+        % branches
+        \foreach \y/\n/\xa/\xb in {1/Axe 1/1/2, 2/Axe 2/1/3, 3/Axe 3/1/4, 4/Axe 4/1/5, 5/Intro et concl./1/6}{
+          \draw[bleuclair, line width=1pt] (0,0) .. controls (0.3,\y) .. (\xa,\y) -- (\xb,\y) .. controls (\xb+0.5,\y) .. (\xb+0.8,0);
+          \node[b] at (\xa+0.5,\y) {};
+          \node[lbl, anchor=east] at (0.9,\y) {\n};
+          \node[c] at (\xb+0.8,0) {};
+        }
+      \end{tikzpicture}
+      \\[2pt]{\scriptsize Une branche par axe, puis fusion dans \texttt{main}}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \small
+      \begin{enumerate}
+        \item Une \textbf{branche} par membre
+        \item \texttt{git add} / \texttt{git commit}
+        \item \texttt{git push}
+        \item \textbf{Demande de fusion} (pull request)
+        \item \textbf{Merge} dans \texttt{main}
+        \item \texttt{git pull} pour se mettre à jour
+      \end{enumerate}
+      \vspace{0.2cm}
+      {\scriptsize Rapport rédigé en \LaTeX{}, compilé avec MiKTeX,\\présentation réalisée avec Beamer.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\input{diapos/5-conclusion}
+
+% ============================================================
+% 16. Merci
+% ============================================================
+\begin{frame}[plain]
+  \centering
+  \vspace{1cm}
+  {\Huge\bfseries\color{bleuenta} Merci pour votre attention\par}
+  \vspace{0.6cm}
+  {\Large Avez-vous des questions ?\par}
+  \vspace{0.8cm}
+  \includegraphics[height=2.5cm]{illustration-ia.png}\\[0.4cm]
+  {\small Dépôt GitHub : \texttt{github.com/malak8ouahiddyne/PROJET-JIBOUNI}}
+\end{frame}
+
+\end{document}
