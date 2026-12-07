@@ -1,13 +1,40 @@
 % Axe 2 -- Les biais et les hallucinations -- durée : 3 minutes
-% Modifier seulement ce fichier, puis : git add / git commit / git push
 \section{Axe 2 -- Les biais et les hallucinations}
 
-\begin{frame}{Axe 2 -- Les biais et les hallucinations}
-  \orateur{Prénom Nom}
+\begin{frame}{Axe 2 -- Biais et hallucinations : définitions}
+  \orateur{Malak Ouahiddyne}
+  \begin{block}{Biais algorithmique}
+    Erreur \textbf{systématique} qui pousse un système à traiter de façon
+    injuste certaines personnes ou certains groupes.
+  \end{block}
+  \vspace{0.2cm}
+  \begin{block}{Hallucination de l'IA}
+    Réponse qui paraît \textbf{convaincante} mais qui est \textbf{fausse ou inventée}.
+  \end{block}
+  \vspace{0.2cm}
+  \textbf{Principales causes :}
   \begin{itemize}
-    \item À compléter : Qu'est-ce qu'un biais algorithmique ?
-    \item À compléter : Qu'est-ce qu'une hallucination de l'IA ?
-    \item À compléter : Quelles sont les principales causes ?
-    \item À compléter : Différence entre les deux notions
+    \item données déséquilibrées ou reflétant des inégalités passées ;
+    \item choix des concepteurs (variables, objectif) ;
+    \item le modèle prédit le plus probable, \textbf{sans vérifier} si c'est vrai.
   \end{itemize}
+\end{frame}
+
+\begin{frame}{Axe 2 -- Différence entre les deux notions}
+  \orateur{Malak Ouahiddyne}
+  \centering\small
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{|p{3.2cm}|p{4.8cm}|p{4.8cm}|}
+    \hline
+    \rowcolor{bleuenta} & \color{white}\textbf{Biais} & \color{white}\textbf{Hallucination} \\
+    \hline
+    \textbf{Nature} & Erreur systématique, répétée & Erreur ponctuelle, imprévisible \\
+    \hline
+    \textbf{Qui est touché ?} & Surtout certains groupes & Tout utilisateur \\
+    \hline
+    \textbf{Cause principale} & Données et conception & Prédiction sans vérification \\
+    \hline
+    \textbf{Risque} & Discrimination & Désinformation \\
+    \hline
+  \end{tabular}
 \end{frame}
