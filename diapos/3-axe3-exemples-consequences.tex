@@ -1,15 +1,12 @@
-%==================== EXEMPLES DE BIAIS ====================
 \section{Exemples de biais}
 
 \begin{frame}{Biais : recrutement et justice}
 	\begin{block}{Rappel}
 		Un \textbf{biais} apparaît quand l'IA reproduit des préjugés présents dans ses données d'entraînement.
 	\end{block}
-	\pause
 	\begin{exampleblock}{Recrutement (Amazon)}
 		Un outil de tri de CV a été abandonné vers 2018 : il défavorisait les candidatures féminines.
 	\end{exampleblock}
-	\pause
 	\begin{alertblock}{Justice (COMPAS, États-Unis)}
 		Un logiciel d'évaluation du risque de récidive a été accusé de surestimer le risque pour les personnes noires.
 	\end{alertblock}
@@ -19,35 +16,28 @@
 	\begin{columns}
 		\column{0.5\textwidth}
 		\begin{itemize}
-			\item<1-> Étude \emph{Gender Shades} (2018)
-			\item<2-> Taux d'erreur beaucoup plus élevés pour les \textbf{femmes à peau foncée}
-			\item<3-> Cause : données d'entraînement peu diversifiées
+			\item Étude \emph{Gender Shades} (2018)
+			\item Taux d'erreur beaucoup plus élevés pour les \textbf{femmes à peau foncée}
+			\item Cause : données d'entraînement peu diversifiées
 		\end{itemize}
 		
 		\column{0.46\textwidth}
-		\IfFileExists{images/image1.png}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image1.png}}{%
-		\IfFileExists{images/image1.jpg}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image1.jpg}}{%
-		\IfFileExists{images/image1.jpeg}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image1.jpeg}}{%
-		\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering IMAGE MANQUANTE\\ \texttt{images/image1}}}}}}
+		\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image1}
 	\end{columns}
 \end{frame}
 
-%==================== EXEMPLES D'HALLUCINATIONS ====================
 \section{Exemples d'hallucinations}
 
 \begin{frame}{Hallucinations : cas réels}
 	\begin{block}{Définition}
 		Une \textbf{hallucination} est une réponse fausse, mais présentée de façon très convaincante.
 	\end{block}
-	\pause
 	\begin{exampleblock}{Fausses jurisprudences (2023)}
 		Un avocat américain a cité devant un tribunal des affaires inventées par ChatGPT.
 	\end{exampleblock}
-	\pause
 	\begin{exampleblock}{Erreur de Google Bard (2023)}
 		Lors d'une démonstration, le chatbot a donné une information fausse sur le télescope James Webb.
 	\end{exampleblock}
-	\pause
 	\begin{exampleblock}{Chatbot d'Air Canada (2024)}
 		Le chatbot a annoncé une règle de remboursement inexacte : la compagnie a été condamnée à l'appliquer.
 	\end{exampleblock}
@@ -57,20 +47,16 @@
 	\begin{columns}
 		\column{0.5\textwidth}
 		\begin{itemize}
-			\item<1-> L'IA ne \og sait \fg{} pas : elle prédit le mot le plus probable
-			\item<2-> Elle peut inventer des sources, des chiffres ou des citations
-			\item<3-> Le ton assuré rend l'erreur difficile à repérer
+			\item L'IA ne \og sait \fg{} pas : elle prédit le mot le plus probable
+			\item Elle peut inventer des sources, des chiffres ou des citations
+			\item Le ton assuré rend l'erreur difficile à repérer
 		\end{itemize}
 		
 		\column{0.46\textwidth}
-		\IfFileExists{images/image2.png}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image2.png}}{%
-		\IfFileExists{images/image2.jpg}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image2.jpg}}{%
-		\IfFileExists{images/image2.jpeg}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image2.jpeg}}{%
-		\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering IMAGE MANQUANTE\\ \texttt{images/image2}}}}}}
+		\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/image2}
 	\end{columns}
 \end{frame}
 
-%==================== CONSEQUENCES ====================
 \section{Conséquences}
 
 \begin{frame}{Conséquences des biais et des hallucinations}
@@ -97,9 +83,9 @@
 
 \begin{frame}{Comment limiter les risques ?}
 	\begin{itemize}
-		\item<1-> Utiliser des données \textbf{variées et représentatives}
-		\item<2-> \textbf{Vérifier} toujours les réponses importantes
-		\item<3-> Garder un \textbf{contrôle humain} sur les décisions
-		\item<4-> Auditer et tester régulièrement les systèmes
+		\item Utiliser des données \textbf{variées et représentatives}
+		\item \textbf{Vérifier} toujours les réponses importantes
+		\item Garder un \textbf{contrôle humain} sur les décisions
+		\item Auditer et tester régulièrement les systèmes
 	\end{itemize}
 \end{frame}
